@@ -1,5 +1,7 @@
 ## **Welcome to the Proyecto_JuegoCartas wiki!**
 
+### Este proyecto fue realizado por: Sebastián Serna Madrid y Diego Alejandro Vélez Velásquez
+
 ### Contenidos (El orden pensado para leer la documentación)
 
 **1.** Documentación proyecto: https://github.com/Diego-Alejo/Proyecto_JuegoCartas/wiki/Documentaci%C3%B3n-Proyecto
