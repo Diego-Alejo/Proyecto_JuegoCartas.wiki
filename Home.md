@@ -6,8 +6,8 @@
 
 **1.** Documentación proyecto: https://github.com/Diego-Alejo/Proyecto_JuegoCartas/wiki/Documentaci%C3%B3n-Proyecto
 
-**2.** https://github.com/Diego-Alejo/Proyecto_JuegoCartas/wiki/Doc.-Proyecto:-Capturas-de-pantalla-del-juego
+**2.** Doc. Proyecto: Capturas de pantalla (del juego): https://github.com/Diego-Alejo/Proyecto_JuegoCartas/wiki/Doc.-Proyecto:-Capturas-de-pantalla-del-juego
 
-**2** Doc. Proyecto: Capturas de pantalla: https://github.com/Diego-Alejo/Proyecto_JuegoCartas/wiki/Doc.-Proyecto:-Capturas-de-pantalla-del-c%C3%B3digo
+**3.** Doc. Proyecto: Capturas de pantalla (del código): https://github.com/Diego-Alejo/Proyecto_JuegoCartas/wiki/Doc.-Proyecto:-Capturas-de-pantalla-del-c%C3%B3digo
 
-**3** Diagramas de clase: https://github.com/Diego-Alejo/Proyecto_JuegoCartas/wiki/Diagrama-de-clases
+**4.** Diagramas de clase: https://github.com/Diego-Alejo/Proyecto_JuegoCartas/wiki/Diagrama-de-clases
