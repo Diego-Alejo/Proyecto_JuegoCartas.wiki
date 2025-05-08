@@ -15,10 +15,10 @@ Jugador 2:
 
 ![image](https://github.com/user-attachments/assets/ac3e5d5f-1605-4b03-9b73-6d5009a61e14)
 
-(servido cargado)
+### El Servidor ya con la información de ambos jugadores
 ![image](https://github.com/user-attachments/assets/e6b11581-30b9-42f8-a788-55961ee31fbe)
 
-(como se ve cargado)
+### Cómo se muestra para los jugadores. Listo para iniciar el juego
 ![image](https://github.com/user-attachments/assets/781cf04e-53ef-463e-8c06-7deced0ab037)
 
 (servidor accion cargada)
