@@ -21,9 +21,13 @@ Jugador 2:
 ### Cómo se muestra para los jugadores. Listo para iniciar el juego
 ![image](https://github.com/user-attachments/assets/781cf04e-53ef-463e-8c06-7deced0ab037)
 
-(servidor accion cargada)
+### La acción realizada cargada en el servidor
 ![image](https://github.com/user-attachments/assets/48c78efe-43b1-4fb9-abc1-badf536ccf69)
 
-(Ronda)
+### Primera ronda ya jugada
 ![image](https://github.com/user-attachments/assets/cbb5201b-54c8-4435-8e85-2819e15db399)
+
+### Primera ronda cargada en el servidor
+![image](https://github.com/user-attachments/assets/336abe56-f98f-4fee-80b6-2fb77985f61a)
+
 
